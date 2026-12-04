@@ -301,6 +301,22 @@ export default function AddInOfficePage() {
       ),
     },
     {
+      q: "Muốn gỡ bỏ Add-in khỏi Word và Excel thì làm thế nào?",
+      a: (
+        <>
+          Nếu bạn đang dùng bản 2.0, có thể gỡ trực tiếp trong Word: mở thẻ <strong>THỂ THỨC VĂN BẢN</strong> → <strong>Cài đặt</strong> → tab <strong>Cấu hình</strong> → bấm <strong>Gỡ cài đặt</strong> (có tùy chọn giữ lại dữ liệu đơn vị). Trường hợp cần gỡ từ bên ngoài, hãy tải tệp gỡ cài đặt độc lập dưới đây về giải nén rồi chạy:
+          <span className="mt-3 flex flex-wrap gap-3">
+            <a href={latestDownload("GoCai_ChuanHoaTheThuc_Windows.zip")} download className="inline-flex items-center gap-1.5 rounded-lg border border-border bg-background px-3 py-1.5 text-sm font-medium text-foreground hover:border-primary/50">
+              <Download className="h-3.5 w-3.5" aria-hidden /> Gỡ cài đặt Windows (.zip)
+            </a>
+            <a href={latestDownload("GoCai_ChuanHoaTheThuc_Mac.zip")} download className="inline-flex items-center gap-1.5 rounded-lg border border-border bg-background px-3 py-1.5 text-sm font-medium text-foreground hover:border-primary/50">
+              <Download className="h-3.5 w-3.5" aria-hidden /> Gỡ cài đặt macOS (.zip)
+            </a>
+          </span>
+        </>
+      ),
+    },
+    {
       q: "Tôi có phải trả phí hay mua mã bản quyền không?",
       a: "Bộ công cụ được phát hành và chia sẻ miễn phí 100% nhằm hỗ trợ cán bộ, công chức, viên chức và người làm văn phòng nâng cao năng suất soạn thảo. Khi có kết nối mạng, phần mềm tự động ghi nhận máy hợp lệ.",
     },
@@ -439,6 +455,16 @@ export default function AddInOfficePage() {
             <span className="eyebrow">Tải về</span>
             <h2 className="h2 mt-4">Chọn đúng bộ cho máy của bạn</h2>
             <p className="lead mt-4">Tải trực tiếp từ máy chủ 3DO TECH, kèm phiên bản, dung lượng và mã SHA-256 từng tệp.</p>
+            <p className="mt-3 text-sm text-muted-foreground">
+              Cần gỡ cài đặt? Có thể gỡ ngay trong <strong>Cài đặt → Cấu hình</strong> của Word, hoặc tải bộ gỡ độc lập:{" "}
+              <a href={latestDownload("GoCai_ChuanHoaTheThuc_Windows.zip")} download className="font-medium text-primary underline underline-offset-4">
+                Windows (.zip)
+              </a>{" "}
+              ·{" "}
+              <a href={latestDownload("GoCai_ChuanHoaTheThuc_Mac.zip")} download className="font-medium text-primary underline underline-offset-4">
+                macOS (.zip)
+              </a>
+            </p>
           </Reveal>
 
           <div className="mt-10 space-y-5">
