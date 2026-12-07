@@ -181,7 +181,7 @@ export function InstallGuideDialog({ kind, onClose }: { kind: InstallKind | null
         <div className="mx-6 mb-5 flex items-start gap-2 rounded-lg bg-muted/70 px-3 py-2.5 text-[13px] leading-relaxed text-muted-foreground">
           <Sparkles className="mt-0.5 h-3.5 w-3.5 shrink-0 text-primary" aria-hidden />
           <p>
-            {nd.meo} Cần giúp thêm? Hỏi <b className="text-foreground">Bé Đô</b> ở góc màn hình, bạn sẽ được chỉ từng bước.
+            {nd.meo} Cần giúp thêm? Hỏi <b className="text-foreground">Bé Đu</b> ở góc màn hình, bạn sẽ được chỉ từng bước.
           </p>
         </div>
 

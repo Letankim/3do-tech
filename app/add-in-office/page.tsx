@@ -295,7 +295,7 @@ export default function AddInOfficePage() {
             chọn <strong>Actions → Allow on device</strong> (hoặc <em>Restore</em>), rồi chạy lại bộ cài. Chỉ làm vậy với tệp tải từ trang này.
           </span>
           <span className="mt-2 block">
-            Chưa rõ cách làm? Hỏi <strong>Bé Đô</strong> ở góc màn hình, hoặc gọi Mr. Cường để được chỉ từng bước.
+            Chưa rõ cách làm? Hỏi <strong>Bé Đu</strong> ở góc màn hình, hoặc gọi Mr. Cường để được chỉ từng bước.
           </span>
         </>
       ),
