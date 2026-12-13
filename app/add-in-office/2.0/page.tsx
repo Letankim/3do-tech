@@ -178,7 +178,7 @@ export default function AddInOffice2Page() {
           <ul className="mt-4 grid gap-2.5 text-[0.95rem] leading-relaxed">
             <li>
               • Windows: chạy lại <code className={codeCls}>CaiDat_ChuanHoaTheThuc.exe</code>, bấm <strong>No</strong> để gỡ (bộ dự phòng:{" "}
-              <code className={codeCls}>GoCai_Windows.bat</code>).
+              <code className={codeCls}>thanh_phan\GoCai_Windows.bat</code>).
             </li>
             <li>
               • macOS: mở Terminal, kéo tệp <code className={codeCls}>GoCai_Mac.sh</code> trong bộ cài dự phòng (.zip, đã giải nén) vào rồi nhấn Enter.
