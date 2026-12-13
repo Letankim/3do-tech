@@ -1,34 +1,34 @@
 {
-  "version": "v2026.12.06.2",
-  "published": "2026-12-06T23:25:12",
+  "version": "v2026.12.13.5",
+  "published": "2026-12-13T17:59:41",
   "files": {
     "Bo_Cai_Dat_AddIn_Windows.zip": {
-      "size": 246366,
-      "sha256": "116f6331baa81aa7cbdd59075b77ee1e6fa4960a58cde6aa69bf9ee127f3f46e"
+      "size": 246751,
+      "sha256": "a6b2d717eaadfe03cebc07c3e49e499b50481160776da28bc19fa6853b5d2028"
     },
     "Bo_Cai_Dat_AddIn_Mac.zip": {
-      "size": 251218,
-      "sha256": "bab0b24d9e3ae3029cf5540ddcb97576a295aaade3fbf747ad42e00bff9a7435"
+      "size": 251600,
+      "sha256": "2af8431672946211d03e35b9b14b40c578e493e0fc782d22d67f83aa719f6692"
     },
     "ChuanHoa_VanBanDang.dotm": {
-      "size": 183210,
-      "sha256": "18ddb826794da4322a7823f052704ead3c68dafcbb3cb33e25e5899ef3e3bfbf"
+      "size": 183406,
+      "sha256": "10e27f8be8abebc3440c0b4be15119c1b17de01061566e6054690a2f4320d615"
     },
     "ChuanHoa_Excel.xlam": {
-      "size": 64219,
-      "sha256": "ba38a17f99daa78ffc112df2d93ba28f51781e2b3d1965763fbfc960a8233da0"
+      "size": 64382,
+      "sha256": "87e3c16ae76d18df680f0c91899a68dd13eed388928ff4c3adf692dd577fd49b"
     },
     "ChuanHoa_VanBanDang_Win.dotm": {
-      "size": 181428,
-      "sha256": "0b6786f74142814db81176aba80a5981ce5dc6b5f35fe24689fdf3e8b541d710"
+      "size": 181648,
+      "sha256": "a6c6f3d8b3d80f324712fd23c9fbf5e39b151e85548bfd53da2a4174c8ff1816"
     },
     "ChuanHoa_Excel_Win.xlam": {
-      "size": 62437,
-      "sha256": "59f7c88e932e59cead5204151e7a290e10dbd26753d7715b6a8945c817ba0f79"
+      "size": 62586,
+      "sha256": "3e903398c5c6b1d9d7487bb8abbe7b9ebe10a1b377e792215b8cb6da2ec29691"
     },
     "version.json": {
       "size": 1213,
-      "sha256": "167675a9d6c174eb63543b8e187eae4b400cfaa7003b0b60f4d644e803ab6f44"
+      "sha256": "19d7f681e926ecdcd88a30f86e906d93d5c7927caf7ed6613e6a8dd8933920c8"
     }
   }
 }
