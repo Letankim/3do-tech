@@ -1,27 +1,27 @@
 {
-  "version": "2.0 · 2026.12.31.1",
-  "published": "2026-12-31",
+  "version": "2.0 · 2026.12.27.1",
+  "published": "2026-12-27",
   "engine": "0.1.5",
   "files": {
     "CaiDat_ChuanHoaTheThuc.zip": {
-      "size": 12961096,
-      "sha256": "f7ca9e9c78ed7e91267d9c1aef0ca69e2ad29679f274ed8464cac505f46f0291"
+      "size": 12535918,
+      "sha256": "2e5b6ad565f2f96665bb46ca7ebf0916f115e46089aea3d45c53648dd31e7cd9"
     },
     "Bo_Cai_Dat_Windows.zip": {
-      "size": 11936995,
-      "sha256": "3949f09c530fc079577ba13f38bebe3ae8ad7d56db30c94f4159ba693966e7e0"
+      "size": 11505212,
+      "sha256": "801a61e4e6564e0a18c0e49f1178bb2f7329e6682dc303a68b57fca588c666a2"
     },
     "Bo_Cai_Dat_Mac.zip": {
-      "size": 22234987,
-      "sha256": "8755bcff62af2f6f141162f643545a346311e42758b90f06923e3ec58cb914f0"
+      "size": 21395685,
+      "sha256": "e22df5dea9fdcc1ff22dca792b5d0fbb0574a62d4b92453b7ff67e677b663756"
     },
     "CaiDat_ChuanHoaTheThuc_Mac.pkg": {
-      "size": 22235511,
-      "sha256": "0365a5f281039e7d22f4a9de73deda314040f1617a6e2113f589fb706499c2e4"
+      "size": 21408800,
+      "sha256": "fca9aafe668a75e5e53fb1295c0e8ffefd35bb17abfbf37a50063bbdf464772e"
     },
     "GoCai_ChuanHoaTheThuc_Windows.zip": {
       "size": 1401,
-      "sha256": "b282ed6ad2f55dcf7706b82203b1818e7344f938c3879eba2ed0483c6be3ffc9"
+      "sha256": "b5519fe838080aabf304af76e44b37a441c5e2fd2a4252c2b20f00e706f6662a"
     },
     "GoCai_ChuanHoaTheThuc_Mac.zip": {
       "size": 2138,
